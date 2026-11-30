@@ -157,6 +157,8 @@ Full image generation requires CUDA, model weights, and the Infinity runtime; it
 
 ## Citation
 
+Authors: Le-Hoang Bui, Hoang-Nguyen Cao, Trung-Nghia Le, and Dinh-Khoi Vo. The `†` marker denotes equal contribution; the `‡` marker denotes equal advising.
+
 ```bibtex
 @inproceedings{bui2026copfb,
   title     = {Content-Preserving Principal Feature Blending for Training-Free Style Personalization},
