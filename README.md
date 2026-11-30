@@ -160,7 +160,7 @@ Full image generation requires CUDA, model weights, and the Infinity runtime; it
 ```bibtex
 @inproceedings{bui2026copfb,
   title     = {Content-Preserving Principal Feature Blending for Training-Free Style Personalization},
-  author    = {Le-Hoang Bui and Hoang-Nguyen Cao and Trung-Nghia Le and Minh-Triet Tran and Dinh-Khoi Vo},
+  author    = {Le-Hoang Bui and Hoang-Nguyen Cao and Trung-Nghia Le and Dinh-Khoi Vo},
   booktitle = {Proceedings of SOICT 2026},
   year      = {2026}
 }
